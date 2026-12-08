@@ -1,0 +1,103 @@
+/* Visit & contact page only (visit.html). Loaded after site.css.
+   Split hero, envelope address, landmark + "ways" registers, contact list, hours card, FAQ columns. */
+
+/* Hero: split like Happenings; photo first on small screens */
+.visit-hero{ background:var(--paper); }
+.visit-hero h1{ margin-bottom:var(--s-3); }
+.visit-hero .deck{ max-width:28ch; margin-bottom:0; }
+.visit-hero .body{ max-width:48ch; margin:var(--s-5) 0 var(--s-6); }
+@media (min-width:900px){
+  .visit-hero{ grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); min-height:min(72vh, 680px); }
+  .visit-hero .photo{ min-height:540px; }
+}
+@media (max-width:899px){
+  .visit-hero .photo{ order:-1; aspect-ratio:4/3; max-height:60vh; }
+}
+@media (max-width:520px){ .visit-hero .tonight-line .sep{ display:none; } }
+
+/* Find us */
+.find-grid{ align-items:start; }
+@media (min-width:900px){ .find-grid{ gap:clamp(40px, 6vw, 96px); } }
+.envelope{
+  position:relative; display:block; font-style:normal;
+  font-family:var(--font-display); font-size:clamp(1.2rem, 1.1rem + .5vw, 1.45rem); line-height:1.45; color:var(--green);
+  background:var(--paper-3); border:1px solid var(--rule); border-top:3px solid var(--green);
+  padding:var(--s-6) calc(var(--s-6) + 76px) var(--s-6) var(--s-6);
+  margin-top:var(--s-5);
+}
+.envelope::before{ content:""; position:absolute; left:0; right:0; top:3px; border-top:1px solid var(--green); }
+.envelope .env-name{ display:block; font-weight:700; text-transform:uppercase; letter-spacing:.08em; font-size:.74em; margin-bottom:.35em; }
+.envelope .env-corner{ display:block; font-style:italic; color:var(--slate); font-size:.78em; margin-top:.45em; }
+.env-stamp{
+  position:absolute; top:var(--s-5); right:var(--s-5); width:60px; height:74px;
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px;
+  border:1.5px solid var(--red); outline:1.5px dotted var(--red); outline-offset:3px; color:var(--red);
+  transform:rotate(3deg);
+}
+.env-stamp .tower-mark{ width:20px; color:var(--red); }
+.env-stamp span{ font-family:var(--font-poster); font-size:1rem; line-height:1; letter-spacing:.06em; }
+@media (max-width:420px){
+  .envelope{ padding-right:var(--s-5); padding-top:calc(var(--s-6) + 72px); }
+  .env-stamp{ left:var(--s-5); right:auto; top:var(--s-5); width:52px; height:64px; }
+}
+
+.small-head{ font-family:var(--font-text); font-size:.75rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--slate); margin:var(--s-7) 0 var(--s-2); }
+.landmarks{ margin:0 0 var(--s-5); border-top:1px solid var(--rule); }
+.landmarks > div{ display:grid; gap:2px var(--s-5); padding:var(--s-3) 0; border-bottom:1px solid var(--rule); }
+.landmarks dt{ font-family:var(--font-display); font-weight:600; color:var(--green); }
+.landmarks dd{ margin:0; font-size:var(--step--1); }
+@media (min-width:560px){ .landmarks > div{ grid-template-columns:11.5rem 1fr; align-items:baseline; } }
+.find-photo{ margin:0; }
+@media (min-width:900px){ .find-photo{ position:sticky; top:calc(var(--header-h) + 24px); } }
+
+/* Getting here: a timetable-like register */
+.getting-grid .lead{ max-width:46ch; }
+.ways{ margin:var(--s-6) 0 var(--s-3); border-top:3px solid var(--green); position:relative; }
+.ways::before{ content:""; position:absolute; left:0; right:0; top:3px; border-top:1px solid var(--green); }
+.ways > div{ display:grid; grid-template-columns:8.5rem 1fr; gap:var(--s-4); align-items:baseline; padding:var(--s-3) 0; border-bottom:1px solid rgb(48 59 57 / .2); }
+.ways dt{ font-family:var(--font-text); font-size:.72rem; font-weight:600; line-height:1.4; text-transform:uppercase; letter-spacing:.12em; color:var(--slate); }
+.ways dd{ margin:0; }
+@media (max-width:420px){ .ways > div{ grid-template-columns:1fr; gap:2px; } }
+.trolley{ margin:0; }
+.trolley .photo img{ transform:scale(1.1); object-position:50% 40%; } /* trims the print's white border */
+@media (min-width:900px){ .trolley{ margin-top:var(--s-8); } }
+
+/* Contact */
+.contact-grid{ align-items:start; }
+.contact-list{ margin:0; border-top:1px solid var(--rule); }
+.contact-list > div{ display:grid; gap:4px var(--s-5); padding:var(--s-4) 0; border-bottom:1px solid var(--rule); }
+@media (min-width:560px){ .contact-list > div{ grid-template-columns:10rem 1fr; align-items:baseline; } }
+.contact-list dt{ font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--slate); }
+.contact-list dd{ margin:0; }
+.contact-list .text-link{ min-height:44px; align-items:center; }
+.contact-big{ font-family:var(--font-display); font-weight:600; font-size:var(--step-2); color:var(--green); text-decoration:none; }
+.contact-big:hover{ text-decoration:underline; }
+.hours-card{ background:var(--paper-2); border-top:3px solid var(--green); position:relative; padding:var(--s-6); }
+.hours-card::before{ content:""; position:absolute; left:0; right:0; top:3px; border-top:1px solid var(--green); }
+.hours-card h3{ margin:0 0 var(--s-4); }
+.hours-card .hours{ border-color:rgb(48 59 57 / .2); }
+.hours-card .hours > div + div{ border-color:rgb(48 59 57 / .2); }
+.hours-fallback{ font-family:var(--font-display); font-style:italic; font-size:var(--step-1); color:var(--green); margin:var(--s-5) 0 0; }
+
+/* FAQ */
+.faq-cols{ align-items:start; }
+.faq-group{ font-family:var(--font-text); font-size:.75rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--slate); margin:0 0 var(--s-2); }
+.faq-cols .faq{ border-top-color:rgb(48 59 57 / .25); }
+.faq-cols .faq details{ border-bottom-color:rgb(48 59 57 / .2); }
+.faq-cols .faq summary{ font-size:1.125rem; padding-block:var(--s-4); }
+.faq-aside{ margin-top:var(--s-6); padding:var(--s-5); background:var(--paper); border-left:3px solid var(--red); }
+.faq-aside .eyebrow{ margin-bottom:var(--s-2); }
+
+/* Access note (under the hours card) */
+.contact-side{ display:grid; gap:var(--s-5); }
+.access-note{ border:1px solid var(--rule); border-left:3px solid var(--red); padding:var(--s-5) var(--s-6); background:var(--paper); }
+.access-note h3{ font-size:1.25rem; margin:0 0 var(--s-2); }
+.access-note p{ font-size:var(--step--1); margin-bottom:var(--s-3); max-width:52ch; }
+
+/* Closing */
+.close-mark{ width:22px; color:var(--gold); margin:0 auto var(--s-4); }
+.visit-close h2{ margin-bottom:var(--s-5); }
+.visit-close .btn-row{ justify-content:center; }
+
+/* Mock review mode: keep the owner's question readable beside the big phone number */
+html.review .contact-big{ font-size:1.125rem; line-height:1.6; }

@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Accessibility | The Saxtons River Inn, Saxtons River, Vermont</title>
+<meta name="description" content="An honest guide to accessible features at the Saxtons River Inn, a 1903 village hotel in Saxtons River, Vermont, plus our website accessibility statement.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400..900;1,400..700&family=Libre+Franklin:ital,wght@0,400..700;1,400&family=League+Gothic&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/page-accessibility.css">
+<script src="assets/js/gate.js"></script>
+<script src="assets/js/mock.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- MOCK BANNER (remove before launch) -->
+<div class="mock-banner" role="note">
+  <div class="container">
+    <p>Draft mock for owner review · not a live website · photos are borrowed placeholders</p>
+    <button class="mock-toggle" type="button" aria-pressed="false">Show what we need from you <span class="count">0</span></button>
+  </div>
+</div>
+
+<!-- UTILITY ROW -->
+<div class="utility">
+  <div class="container">
+    <a href="visit.html">27 Main Street, Saxtons River, Vermont</a>
+    <span class="tonight"><span class="utility-dot" aria-hidden="true"></span><b>Tonight</b> <span class="tbc" data-ask="Tonight's hours, e.g. dining room and bar times">Dining room &amp; bar hours to come</span></span>
+    <span class="right">
+      <a href="tel:+18028692110"><span class="tbc" data-ask="Confirm the main number (Facebook lists 802-344-0124)">(802) 869-2110</span></a>
+      <a class="is-placeholder-link" href="https://www.opentable.com/r/the-saxtons-river-inn-saxtons-river" target="_blank" rel="noopener">Reserve a table <span aria-hidden="true">&#8599;</span><span class="visually-hidden">(opens OpenTable in a new tab)</span></a>
+      <a href="events.html#inquire">Plan an event &rarr;</a>
+    </span>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="The Saxtons River Inn, home">
+      <svg class="tower-mark" viewBox="0 0 48 80" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 2v4M3 22 Q14 17 24 6 Q34 17 45 22M3 22H45M6 22v4h36v-4M9 28.5h30V76H9zM13 32h8.5v10H13zM26.5 32H35v10h-8.5zM13 37l4.25-5 4.25 5-4.25 5zM26.5 37l4.25-5 4.25 5-4.25 5zM9 46H39M13 49.5h8.5v8H13zM26.5 49.5H35v8h-8.5zM9 61H39M13 64h8.5v8H13zM26.5 64H35v8h-8.5zM1 76H47"/></svg>
+      <span class="brand-text">
+        <span class="brand-name"><span class="the">The</span>Saxtons River Inn</span>
+        <span class="brand-sub">Built 1903 · 27 Main Street</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="stay.html">Stay</a></li>
+        <li><a href="dine.html">Dine &amp; Drink</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="happenings.html">Happenings</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="story.html">Our Story</a></li>
+      </ul>
+    </nav>
+    <div class="header-ctas">
+      <a class="btn btn--secondary is-placeholder-link" href="https://www.opentable.com/r/the-saxtons-river-inn-saxtons-river" target="_blank" rel="noopener">Reserve a table <span class="ext" aria-hidden="true">&#8599;</span><span class="visually-hidden">(opens OpenTable in a new tab)</span></a>
+      <a class="btn btn--primary btn--key is-placeholder-link" href="https://book.example.com/saxtons-river-inn" target="_blank" rel="noopener">Book a room <span class="ext" aria-hidden="true">&#8599;</span><span class="visually-hidden">(opens our booking site in a new tab)</span></a>
+    </div>
+    <details class="menu-toggle">
+      <summary aria-label="Menu">Menu</summary>
+      <div class="menu-panel">
+        <ul>
+          <li><a href="stay.html">Stay</a></li>
+          <li><a href="dine.html">Dine &amp; Drink</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="happenings.html">Happenings</a></li>
+          <li><a href="explore.html">Explore</a></li>
+          <li><a href="story.html">Our Story</a></li>
+          <li><a href="visit.html">Visit &amp; Contact</a></li>
+        </ul>
+        <p class="menu-meta">27 Main Street, Saxtons River, Vermont · <a href="tel:+18028692110">(802) 869-2110</a><br><a class="is-placeholder-link" href="https://www.opentable.com/r/the-saxtons-river-inn-saxtons-river" target="_blank" rel="noopener">Reserve a table <span aria-hidden="true">&#8599;</span><span class="visually-hidden">(opens OpenTable in a new tab)</span></a></p>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="a11y-hero" aria-labelledby="page-title">
+    <div class="container">
+      <div class="a11y-hero-grid">
+        <div class="a11y-hero-text">
+          <p class="eyebrow hero-eyebrow">
+            <svg class="tower-mark" viewBox="0 0 48 80" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 2v4M3 22 Q14 17 24 6 Q34 17 45 22M3 22H45M6 22v4h36v-4M9 28.5h30V76H9zM13 32h8.5v10H13zM26.5 32H35v10h-8.5zM9 46H39M13 49.5h8.5v8H13zM26.5 49.5H35v8h-8.5zM9 61H39M13 64h8.5v8H13zM26.5 64H35v8h-8.5zM1 76H47"/></svg>
+            Getting around the inn &mdash; and this website
+          </p>
+          <h1 id="page-title">Accessibility</h1>
+          <p class="deck">An honest guide to a 1903 building, so you can decide before you book.</p>
+          <p>The inn is a wood-frame hotel built in 1903: three and a half stories, with a five-story corner tower. Buildings of its age weren&rsquo;t designed with every guest in mind. We would rather tell you plainly what to expect, room by room, than have you find out at the door.</p>
+          <div class="btn-row mt-5">
+            <a class="btn btn--primary" href="#features">What to expect</a>
+            <a class="btn btn--secondary" href="#ask">Ask us about access</a>
+            <a class="text-link" href="#website">About this website</a>
+          </div>
+        </div>
+        <figure class="a11y-hero-photo">
+          <div class="photo ar-4x3 photo--frame">
+            <img src="assets/photos/inn/web/exterior-porch-sign-bunting-hydrangeas.jpg" width="1600" height="1062" fetchpriority="high"
+                 alt="The front porch steps of the inn, with white railings on both sides, under the painted willow-tree sign; bunting and white hydrangeas in front."
+                 style="object-position:30% 55%">
+            <span class="draft-chip">Draft photo · previous owners' marketing · rights to confirm</span>
+          </div>
+          <figcaption class="caption">The porch steps on Main Street, in an earlier summer. <span class="tbc tbc--flag" data-ask="Is this still the main entrance? How many steps, and is there a step-free way in?"></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- AT A GLANCE -->
+  <section class="glance-band" aria-labelledby="glance-title">
+    <div class="container">
+      <h2 id="glance-title" class="visually-hidden">At a glance</h2>
+      <dl class="glance">
+        <div><dt>Step-free entrance</dt><dd><span class="tbc" data-ask="Is there a step-free way into the building? Which door?">To confirm</span></dd></div>
+        <div><dt>Elevator</dt><dd><span class="tbc" data-ask="Is there an elevator to the guest floors? (A 2017 guest reported none.)">To confirm</span></dd></div>
+        <div><dt>Accessible guest room</dt><dd><span class="tbc" data-ask="Is there a first-floor or accessible guest room? Which one?">To confirm</span></dd></div>
+        <div><dt>Accessible restroom</dt><dd><span class="tbc" data-ask="Is there an accessible public restroom on the ground floor?">To confirm</span></dd></div>
+      </dl>
+      <p class="glance-note">Last reviewed <span class="tbc" data-ask="Date this guide was last checked against the building">date to come</span>. If anything has changed since, call us before you travel.</p>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Accessible features</p>
+          <h2 id="features-title">What to expect, room by room</h2>
+          <p>From the curb to the guest rooms. Where a detail is missing, we&rsquo;d rather leave it blank than guess.</p>
+        </div>
+      </div>
+      <div class="access-sheet">
+        <table class="data-table data-table--stack access-table">
+          <caption>Accessible features at the inn, as of <span class="tbc" data-ask="Date the features below were checked">date to come</span></caption>
+          <thead>
+            <tr><th scope="col">Area</th><th scope="col">What to expect</th><th scope="col">Good to know</th></tr>
+          </thead>
+          <tbody>
+            <tr class="group"><th scope="rowgroup" colspan="3">Arriving</th></tr>
+            <tr>
+              <th scope="row">Parking</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Is there accessible parking? How many spaces, and where?">Accessible spaces: &mdash;</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="Distance and surface from parking to the entrance">Distance to the door: &mdash;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Main entrance</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="How many steps up to the Main Street porch and door? Handrails?">Steps: &mdash;</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="Is there a step-free route in (side or rear door, ramp)? Door width?">Step-free route: &mdash;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Front desk</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Route from the entrance to the front desk: steps, thresholds?">Route from the door: &mdash;</span></td>
+              <td data-label="Good to know">The desk is the inn&rsquo;s original varnished bar. <span class="tbc" data-ask="Counter height? Is there a lower spot or can staff come around?">Counter height: &mdash;</span></td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr class="group"><th scope="rowgroup" colspan="3">Downstairs</th></tr>
+            <tr>
+              <th scope="row">Dining room</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Is the route to the dining room step-free?">Step-free route: &mdash;</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="Table types: can a wheelchair pull up to a table?">Table seating: &mdash;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Bar</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Is the route to the bar step-free?">Step-free route: &mdash;</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="Seating at the bar: stools only, or tables too?">Seating: &mdash;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Restrooms</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Is there an accessible public restroom? Which floor?">Accessible restroom: &mdash;</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="Door width, grab bars, turning space">Door width, grab bars: &mdash;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Patio, porch &amp; event spaces</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Step-free routes to the patio, porches and any event spaces?">Step-free route: &mdash;</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="Surfaces outdoors (brick, lawn, gravel)?">Surfaces: &mdash;</span></td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr class="group"><th scope="rowgroup" colspan="3">Upstairs</th></tr>
+            <tr>
+              <th scope="row">Stairs &amp; elevator</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Is there an elevator? (A 2017 guest reported none.)">Elevator: &mdash;</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="Number of stairs to each guest floor; handrails on both sides?">Stairs to each floor: &mdash;</span></td>
+            </tr>
+            <tr>
+              <th scope="row">Accessible guest room</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Is there an accessible or first-floor guest room? Which one?">Accessible room: &mdash;</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="For that room: floor, bed height, bath type (roll-in shower or tub), grab bars, door widths">Bed, bath and door widths: &mdash;</span></td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr class="group"><th scope="rowgroup" colspan="3">Other help</th></tr>
+            <tr>
+              <th scope="row">Hearing &amp; vision</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Visual alarms or a kit for guests who are deaf or hard of hearing? Large-print menus?">Aids available: &mdash;</span></td>
+              <td data-label="Good to know">Our hours and bill of fare are on this site as text, so screen readers and zoom work on them.</td>
+            </tr>
+            <tr>
+              <th scope="row">Service animals</th>
+              <td data-label="What to expect"><span class="tbc" data-ask="Confirm the wording: service animals are welcome throughout the inn (required under the ADA).">Welcome throughout the inn</span></td>
+              <td data-label="Good to know"><span class="tbc" data-ask="Anything guests with service animals should know (relief area, etc.)?">Details: &mdash;</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING AN ACCESSIBLE ROOM -->
+  <section class="section theme-vellum" id="booking" aria-labelledby="booking-title">
+    <div class="container">
+      <div class="grid-2 grid-2--top">
+        <div>
+          <p class="eyebrow">Booking</p>
+          <h2 id="booking-title">Booking an accessible room</h2>
+          <p class="lead"><span class="tbc" data-ask="How should guests book an accessible room: online (with the room described in the booking engine), by phone, or both?">How to book an accessible room: details to come.</span></p>
+          <p>Tell us what you need when you book, whether that&rsquo;s fewer stairs, a quieter room or a table near the door at dinner. The more we know, the better we can plan.</p>
+          <div class="btn-row mt-5">
+            <a class="btn btn--primary btn--key is-placeholder-link" href="https://book.example.com/saxtons-river-inn" target="_blank" rel="noopener">Book a room <span class="ext" aria-hidden="true">&#8599;</span><span class="visually-hidden">(opens our booking site in a new tab)</span></a>
+            <a class="text-link" href="stay.html">See the rooms</a>
+          </div>
+        </div>
+        <div>
+          <div class="review-only review-note">
+            <p><b>For the owner (shows only in review mode).</b> A 16-room inn is covered by the ADA rule on hotel reservations (28 CFR 36.302(e)). In plain terms:</p>
+            <ul>
+              <li>Guests must be able to reserve an accessible room the same way, and during the same hours, as any other room.</li>
+              <li>The booking site has to describe the inn&rsquo;s and each room&rsquo;s accessible features in enough detail for a guest to judge for themselves.</li>
+              <li>Accessible rooms are held for guests who need them, and a reserved accessible room is guaranteed.</li>
+            </ul>
+            <p>The small-inn exemption covers only places with five or fewer rooms where the owner lives on site, so it doesn&rsquo;t apply here. Worth checking with your booking-engine vendor and a professional; this is a summary, not legal advice.</p>
+          </div>
+          <div class="callout">
+            <p class="stamp">Before you travel</p>
+            <h3>Old building, honest answers</h3>
+            <p>Some things a 1903 hotel can&rsquo;t change. Many things we can plan around. Ask us before you book, and we&rsquo;ll tell you which is which.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ASK US -->
+  <section class="section" id="ask" aria-labelledby="ask-title">
+    <div class="container">
+      <div class="grid-2 grid-2--top">
+        <div>
+          <p class="eyebrow">Questions about access</p>
+          <h2 id="ask-title">Ask us before you come</h2>
+          <p class="lead">Tell us what you need, and we&rsquo;ll give you a straight answer about steps, routes, rooms and tables.</p>
+        </div>
+        <dl class="ask-list">
+          <div>
+            <dt>Telephone</dt>
+            <dd><a class="ask-big" href="tel:+18028692110"><span class="tbc" data-ask="Which number should guests call about access?">(802) 869-2110</span></a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><span class="tbc" data-ask="Which email address should guests use for access questions?">Email address to come</span></dd>
+          </div>
+          <div>
+            <dt>Who answers</dt>
+            <dd><span class="tbc" data-ask="Who handles access questions, and how quickly do they reply?">Name and reply time to come</span></dd>
+          </div>
+          <div>
+            <dt>In person</dt>
+            <dd>27 Main Street, Saxtons River, Vermont 05154. <a href="visit.html#getting-here">Getting here</a></dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEBSITE STATEMENT -->
+  <section class="section theme-vellum" id="website" aria-labelledby="website-title">
+    <div class="container">
+      <div class="grid-2 grid-2--top">
+        <div>
+          <p class="eyebrow">This website</p>
+          <h2 id="website-title">Website accessibility statement</h2>
+          <p class="lead">We aim to meet the Web Content Accessibility Guidelines (<a href="https://www.w3.org/TR/WCAG22/" target="_blank" rel="noopener">WCAG 2.2 <span aria-hidden="true">&#8599;</span><span class="visually-hidden">(opens in a new tab)</span></a>) at level AA.</p>
+          <p>If anything on this site is hard to use, tell us at <span class="tbc" data-ask="Email address for website accessibility feedback">our email address (to come)</span> or call <a href="tel:+18028692110">(802) 869-2110</a>, and we&rsquo;ll fix it or get you the information another way.</p>
+          <h3 class="small-head">Where we fall short</h3>
+          <p>Room booking and table reservations happen on other companies&rsquo; sites, and we can&rsquo;t control how those work. <span class="tbc" data-ask="Once you pick a booking engine and a reservations tool, we'll check their accessibility and link their statements here.">Their accessibility statements will be linked here.</span> If either gets in your way, call us instead.</p>
+          <p class="hours-note">Statement last reviewed <span class="tbc" data-ask="Date the website was last checked (we'd suggest a yearly check)">date to come</span>.</p>
+        </div>
+        <div>
+          <h3 class="small-head mt-0">What we&rsquo;ve built in</h3>
+          <ul class="built-in">
+            <li>Every page works with a keyboard alone, with a visible outline showing where you are.</li>
+            <li>A &ldquo;Skip to content&rdquo; link, one main heading per page, and clear landmarks for screen readers.</li>
+            <li>Hours and the bill of fare are real text, never PDFs or pictures of menus.</li>
+            <li>Every photo that carries meaning has a written description.</li>
+            <li>Text and buttons meet AA color-contrast levels, and buttons are big enough to tap.</li>
+            <li>We aim for pages that reflow on a phone and at 200% zoom without sideways scrolling.</li>
+            <li>No autoplaying video, carousels or pop-ups. Motion switches off if your device asks for less.</li>
+            <li>Links that open another site say so.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-news">
+      <div>
+        <h2>The Register</h2>
+        <p>Notices, seasonal menus and room openings, <span class="tbc" data-ask="Newsletter name and how often?">about once a month</span>.</p>
+      </div>
+      <form action="#" onsubmit="return false" aria-label="Newsletter sign-up (mock)">
+        <label class="visually-hidden" for="nl-email">Email address</label>
+        <input id="nl-email" type="email" placeholder="Your email address" autocomplete="email">
+        <button class="btn btn--primary" type="submit">Subscribe</button>
+      </form>
+    </div>
+    <div class="footer-main">
+      <div class="letterhead">
+        <svg class="tower-mark" viewBox="0 0 48 80" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 2v4M3 22 Q14 17 24 6 Q34 17 45 22M3 22H45M6 22v4h36v-4M9 28.5h30V76H9zM13 32h8.5v10H13zM26.5 32H35v10h-8.5zM13 37l4.25-5 4.25 5-4.25 5zM26.5 37l4.25-5 4.25 5-4.25 5zM9 46H39M13 49.5h8.5v8H13zM26.5 49.5H35v8h-8.5zM9 61H39M13 64h8.5v8H13zM26.5 64H35v8h-8.5zM1 76H47"/></svg>
+        <p class="lh-name">The Saxtons River Inn</p>
+        <p class="lh-addr">Twenty-Seven Main Street<br>Saxtons River, Vermont 05154<br>Corner of Main Street &amp; Academy Avenue</p>
+        <p class="lh-contact">
+          <a href="tel:+18028692110"><span class="tbc" data-ask="Confirm the main number (Facebook lists 802-344-0124)">(802) 869-2110</span></a><br>
+          <span class="tbc" data-ask="Which email address should guests use?">hello@ (address to come)</span>
+        </p>
+        <div class="footer-hours">
+          <dl class="hours" aria-label="Hours">
+            <div><dt>Dining room</dt><dd><span class="tbc" data-ask="Dining room hours">Hours to come</span></dd></div>
+            <div><dt>Bar</dt><dd><span class="tbc" data-ask="Bar hours">Hours to come</span></dd></div>
+            <div><dt>Front desk</dt><dd><span class="tbc" data-ask="Front desk hours">Hours to come</span></dd></div>
+          </dl>
+        </div>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h3>Stay</h3>
+          <ul><li><a href="stay.html">Rooms</a></li><li><a href="stay.html#policies">Policies</a></li><li><a href="accessibility.html">Accessibility</a></li></ul>
+        </div>
+        <div>
+          <h3>Dine &amp; Drink</h3>
+          <ul><li><a href="dine.html#hours">Hours</a></li><li><a href="dine.html#menu">Bill of fare</a></li><li><a href="events.html">Private dining</a></li></ul>
+        </div>
+        <div>
+          <h3>Events</h3>
+          <ul><li><a href="events.html#inquire">Inquire</a></li><li><a href="events.html#weddings">Weddings</a></li><li><a href="events.html#spaces">Spaces</a></li></ul>
+        </div>
+        <div>
+          <h3>The village</h3>
+          <ul><li><a href="happenings.html">Happenings</a></li><li><a href="explore.html">Explore</a></li><li><a href="story.html">Our Story</a></li><li><a href="visit.html">Visit &amp; Contact</a></li></ul>
+        </div>
+      </div>
+    </div>
+    <p class="footer-heritage">Part of the Saxtons River Village Historic District, listed on the National Register of Historic Places in 1988.</p>
+    <div class="footer-legal">
+      <span>&copy; 2026 The Saxtons River Inn <span class="tbc tbc--flag" data-ask="Legal entity name?"></span></span>
+      <ul>
+        <li><a href="accessibility.html">Accessibility</a></li>
+        <li><a href="credits.html">Photo credits</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE ACTION BAR -->
+<nav class="action-bar" aria-label="Quick actions">
+  <a class="is-primary" href="https://book.example.com/saxtons-river-inn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="4.5"/><path d="M11.2 11.2 20.5 20.5M16.5 16.5l2-2M19 19l1.6-1.6"/></svg>Book<span class="visually-hidden"> a room (opens our booking site in a new tab)</span></a>
+  <a href="https://www.opentable.com/r/the-saxtons-river-inn-saxtons-river" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17.5 3c-2 1.5-3 4.5-3 8h3v10"/></svg>Table<span class="visually-hidden"> reservations (opens OpenTable in a new tab)</span></a>
+  <a href="events.html#inquire"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="1"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Events</a>
+  <a href="tel:+18028692110"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>Call</a>
+</nav>
+
+</body>
+</html>

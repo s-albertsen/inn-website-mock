@@ -1,0 +1,73 @@
+/* Accessibility page only (accessibility.html). Loaded after site.css.
+   Hero, at-a-glance strip, features sheet with grouped rows, ask-us list, built-in checklist. */
+
+/* Hero: text and a framed photo inside the container */
+.a11y-hero{ padding-block:var(--s-7) var(--s-7); }
+.a11y-hero-grid{ display:grid; gap:var(--s-6); grid-template-columns:minmax(0, 1fr); }
+.a11y-hero h1{ font-size:clamp(2.5rem, 1.6rem + 4.4vw, 5.25rem); line-height:.95; letter-spacing:-.02em; color:var(--green); margin:0 0 var(--s-4); }
+.a11y-hero .deck{ max-width:30ch; margin-bottom:var(--s-5); }
+.a11y-hero-text > p:not(.eyebrow):not(.deck){ max-width:54ch; }
+.a11y-hero-photo{ margin:0; }
+@media (min-width:900px){
+  .a11y-hero{ padding-block:var(--s-8); }
+  .a11y-hero-grid{ grid-template-columns:minmax(0, 1.1fr) minmax(0, .9fr); gap:clamp(40px, 5vw, 80px); align-items:center; }
+}
+
+/* At a glance: four answers people look for first */
+.glance-band{ background:var(--paper-2); border-top:3px solid var(--green); position:relative; padding-block:var(--s-5) var(--s-5); }
+.glance-band::before{ content:""; position:absolute; left:0; right:0; top:3px; border-top:1px solid var(--green); }
+.glance{ display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); margin:0; }
+.glance > div{ padding:var(--s-3) var(--s-4) var(--s-3) 0; }
+.glance > div:nth-child(even){ border-left:1px solid rgb(48 59 57 / .18); padding-left:var(--s-4); }
+.glance > div:nth-child(n+3){ border-top:1px solid rgb(48 59 57 / .18); }
+.glance dt{ font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--slate); margin-bottom:2px; }
+.glance dd{ margin:0; font-family:var(--font-display); font-weight:600; font-size:1.25rem; color:var(--green); }
+.glance-note{ font-size:var(--step--1); color:var(--slate); margin:var(--s-4) 0 0; }
+@media (min-width:900px){
+  .glance{ grid-template-columns:repeat(4, minmax(0, 1fr)); }
+  .glance > div{ padding:var(--s-2) var(--s-5); }
+  .glance > div:first-child{ padding-left:0; }
+  .glance > div + div{ border-left:1px solid rgb(48 59 57 / .18); }
+  .glance > div:nth-child(n+3){ border-top:0; }
+}
+
+/* Features sheet */
+.access-sheet{ background:var(--paper); }
+.access-table thead th:first-child{ width:24%; }
+.access-table thead th:nth-child(2){ width:36%; }
+.access-table tbody tr:nth-child(even){ background:transparent; }
+.access-table tr.group th{
+  font-family:var(--font-poster); font-weight:400; font-size:1.6rem; line-height:1; letter-spacing:.02em; text-transform:uppercase;
+  color:var(--red); padding-top:var(--s-6); border-bottom:1px solid var(--green);
+}
+.access-table tbody:first-of-type tr.group th{ padding-top:var(--s-4); }
+@media (max-width:767px){
+  .access-table tr.group{ border:0 !important; background:transparent !important; margin:var(--s-6) 0 var(--s-2); }
+  .access-table tr.group th{ background:transparent !important; padding:0 0 var(--s-2); }
+  .access-table tbody:first-of-type tr.group{ margin-top:var(--s-3); }
+  .access-table td{ flex-direction:column; justify-content:flex-start; gap:2px; }
+}
+
+/* Ask us */
+.ask-list{ margin:0; border-top:1px solid var(--rule); }
+.ask-list > div{ display:grid; gap:4px var(--s-5); padding:var(--s-4) 0; border-bottom:1px solid var(--rule); }
+@media (min-width:560px){ .ask-list > div{ grid-template-columns:9rem 1fr; align-items:baseline; } }
+.ask-list dt{ font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--slate); }
+.ask-list dd{ margin:0; }
+.ask-big{ font-family:var(--font-display); font-weight:600; font-size:var(--step-2); color:var(--green); text-decoration:none; }
+.ask-big:hover{ text-decoration:underline; }
+
+/* Website statement */
+.small-head{ font-family:var(--font-text); font-size:.75rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--slate); margin:var(--s-6) 0 var(--s-3); }
+.built-in{ list-style:none; padding:0; margin:0; border-top:1px solid rgb(48 59 57 / .2); }
+.built-in li{ position:relative; padding:var(--s-3) 0 var(--s-3) 2rem; border-bottom:1px solid rgb(48 59 57 / .2); font-size:var(--step--1); }
+.built-in li::before{
+  content:""; position:absolute; left:4px; top:calc(var(--s-3) + .35em); width:12px; height:7px;
+  border-left:2px solid var(--red); border-bottom:2px solid var(--red); transform:rotate(-45deg);
+}
+.review-note ul{ margin:var(--s-3) 0; }
+.review-note li{ margin-bottom:var(--s-2); }
+html.review #booking .review-note{ margin-bottom:var(--s-5); }
+
+/* Mock review mode: keep the owner's question readable beside the big phone number */
+html.review .ask-big{ font-size:1.125rem; line-height:1.6; }

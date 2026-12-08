@@ -1,0 +1,171 @@
+/* ==========================================================================
+   Our Story (story.html) only. Loaded after site.css.
+   A printed local-history booklet: title plate, contents, a drawn plate
+   of the tower, a ledger, and a bibliography.
+   ========================================================================== */
+
+/* ---------- Title plate (hero) ---------- */
+.story-hero{ background:var(--paper); padding-bottom:var(--s-6); }
+.story-hero-photo{ height:clamp(260px, 52vh, 640px); max-width:1600px; margin-inline:auto; }
+/* Trim the scan's white border on the sides; the top border falls outside the crop */
+.story-hero-photo img{ transform:scale(1.06); transform-origin:50% 0; }
+.story-hero .container{ display:grid; gap:var(--s-4); }
+.story-title{
+  position:relative; z-index:2; background:var(--paper);
+  margin-top:-48px; padding:clamp(28px, 5vw, 52px) clamp(20px, 4vw, 48px);
+  border:1px solid var(--green); text-align:center;
+  box-shadow:0 18px 40px -28px rgb(31 42 39 / .55);
+}
+.story-title::before{ content:""; position:absolute; inset:6px; border:1px solid var(--rule); pointer-events:none; }
+.story-title .eyebrow{ justify-content:center; color:var(--red); }
+.story-title h1{ font-size:var(--step-hero); line-height:1; margin:0 0 var(--s-3); color:var(--green); }
+.story-title .fleuron{ margin:0 auto var(--s-3); }
+.story-title .deck{ max-width:28ch; margin:0 auto; }
+.story-hero .plate-caption{ margin:0; }
+@media (min-width:900px){
+  .story-hero-photo{ height:clamp(380px, 62vh, 660px); }
+  .story-hero .container{ grid-template-columns:minmax(0, 1fr) minmax(0, 600px); gap:var(--s-7); align-items:start; }
+  .story-title{ grid-column:2; grid-row:1; margin-top:-160px; }
+  .story-hero .plate-caption{ grid-column:1; grid-row:1; padding-top:var(--s-4); max-width:36ch; }
+}
+
+/* ---------- Chapter heads ---------- */
+.chapter-head{ margin-bottom:var(--s-6); max-width:62ch; }
+.chapter-head h2{ margin-bottom:.3em; }
+.chapter-head .eyebrow{ gap:.75em; }
+.chapter-num{ font-family:var(--font-display); font-size:1.05rem; font-weight:700; letter-spacing:.08em; line-height:1; color:var(--red); }
+.theme-green .chapter-num{ color:var(--straw); }
+.chapter-rule{ display:inline-block; width:28px; height:1px; background:currentColor; opacity:.6; }
+
+/* ---------- Opening page: lede + contents ---------- */
+.story-open{ padding-block:var(--s-7) var(--section-y); }
+.dropcap::first-letter{
+  float:left; font-family:var(--font-display); font-weight:700; color:var(--red);
+  font-size:3.9em; line-height:.8; margin:.08em .12em 0 0;
+}
+.story-open .lead{ max-width:58ch; }
+.story-open p + p{ max-width:62ch; }
+.contents{ background:var(--paper); border:1px solid var(--rule); border-top:3px solid var(--green); padding:var(--s-5) var(--s-5) var(--s-4); position:relative; }
+.contents::before{ content:""; position:absolute; left:0; right:0; top:3px; border-top:1px solid var(--green); }
+.contents .eyebrow{ margin-bottom:var(--s-2); }
+.contents ol{ list-style:none; margin:0; padding:0; }
+.contents li + li{ border-top:1px solid rgb(201 185 154 / .6); }
+.contents a{ display:flex; align-items:baseline; gap:0; padding:10px 0; min-height:44px; text-decoration:none; color:var(--green); }
+.contents .t{ font-family:var(--font-display); font-weight:600; font-size:1.06rem; }
+.contents .leader{ flex:1; border-bottom:1.5px dotted var(--slate); margin:0 .6em; transform:translateY(-.3em); min-width:1.5em; opacity:.7; }
+.contents .n{ font-family:var(--font-display); font-weight:700; font-size:.95rem; letter-spacing:.06em; line-height:1; color:var(--red); min-width:2em; text-align:right; }
+.contents a:hover .t{ text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.2em; }
+
+/* ---------- Chapter I: the building, with the drawn plate ---------- */
+.plate{ margin:0; background:var(--paper); border:1px solid var(--rule); padding:clamp(14px, 3vw, 32px); position:relative; }
+.plate::before{ content:""; position:absolute; inset:6px; border:1px solid rgb(201 185 154 / .7); pointer-events:none; }
+.plate-title{ font-family:var(--font-display); font-style:italic; font-size:var(--step-1); color:var(--green); text-align:center; margin:0 0 var(--s-2); }
+.plate-title .num{ font-style:normal; font-family:var(--font-text); font-weight:600; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--red); margin-right:.6em; vertical-align:.15em; }
+.tower-drawing{ display:block; width:100%; max-width:580px; height:auto; margin:0 auto; color:var(--green); overflow:visible; }
+.tower-drawing .l2{ stroke-width:1.8px; vector-effect:non-scaling-stroke; }
+.tower-drawing .l1{ stroke-width:1px; vector-effect:non-scaling-stroke; }
+.tower-drawing .faint{ opacity:.55; }
+.tower-drawing .anno{ color:var(--red); }
+.tower-drawing text{ fill:currentColor; stroke:none; font-family:var(--font-text); font-weight:700; font-size:15px; text-anchor:middle; }
+.tower-drawing .roman{ font-family:var(--font-display); font-weight:600; font-size:15px; letter-spacing:.04em; }
+.tower-drawing .co circle{ fill:var(--paper); stroke-width:1.5px; vector-effect:non-scaling-stroke; }
+.tower-drawing .dot{ fill:currentColor; stroke:none; }
+@media (max-width:640px){
+  /* the drawing scales to about half size on phones: enlarge its type */
+  .tower-drawing text{ font-size:22px; }
+  .tower-drawing .roman{ font-size:21px; }
+  .tower-drawing .co circle{ r:19px; }
+}
+.plate figcaption{ margin-top:var(--s-4); padding-top:var(--s-4); border-top:1px solid var(--rule); }
+.plate-note{ font-size:var(--step--2); color:var(--slate); text-align:center; margin:var(--s-4) 0 0; }
+.key{ list-style:none; margin:0; padding:0; display:grid; gap:var(--s-3) var(--s-5); font-size:var(--step--1); line-height:1.45; }
+@media (min-width:640px){ .key{ grid-template-columns:1fr 1fr; } }
+.key li{ display:grid; grid-template-columns:28px 1fr; gap:10px; align-items:start; }
+.key .n{ width:26px; height:26px; border-radius:50%; border:1.5px solid var(--red); color:var(--red); display:grid; place-items:center; font-weight:700; font-size:.8rem; line-height:1; margin-top:-1px; }
+.key b{ display:block; font-family:var(--font-display); font-weight:600; color:var(--green); font-size:1rem; }
+.building-text .lead{ margin-bottom:var(--s-5); }
+.building-text .quick-facts{ margin-top:var(--s-6); }
+.building-text .quick-facts strong{ color:var(--red); font-size:2.2rem; }
+
+/* ---------- Chapter II: the ledger ---------- */
+.story-ledger{ border-top-width:3px; }
+.story-ledger li{ grid-template-columns:8.5rem 1fr; position:relative; padding-block:var(--s-6); }
+.story-ledger .when{ margin:0; font-size:2.5rem; line-height:.9; }
+.story-ledger .when small{
+  display:block; font-family:var(--font-text); font-size:.6875rem; font-weight:600; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--slate); line-height:1.2; margin-bottom:6px;
+}
+.story-ledger .what h3{ font-size:1.375rem; }
+.story-ledger .what p{ margin-bottom:.5em; }
+.story-ledger .what p:last-child{ margin-bottom:0; }
+.story-ledger .thumb{ margin:var(--s-4) 0 0; max-width:320px; }
+.story-ledger .thumb .caption{ margin-top:var(--s-2); }
+@media (min-width:561px){
+  /* ledger paper: a faint red rule between the date column and the entry */
+  .story-ledger li::before{ content:""; position:absolute; top:0; bottom:0; left:calc(8.5rem + 11px); border-left:1px solid rgb(138 47 36 / .28); }
+}
+@media (min-width:561px) and (max-width:899px){
+  .story-ledger .thumb{ grid-column:2; }
+}
+@media (min-width:900px){
+  .story-ledger li.has-thumb{ grid-template-columns:8.5rem 1fr 272px; }
+  .story-ledger li.has-thumb .thumb{ margin-top:0; }
+}
+@media (max-width:560px){
+  .story-ledger li{ grid-template-columns:1fr; padding-block:var(--s-5); }
+  .story-ledger .when{ font-size:2.1rem; }
+}
+.mount{ background:var(--paper); border:1px solid var(--rule); padding:8px; box-shadow:0 1px 0 rgb(0 0 0 / .03), 0 10px 22px -18px rgb(31 42 39 / .6); }
+/* trim the white scan borders inside the mounts */
+.story-ledger .mount .archival img{ transform:scale(1.07); }
+.story-ledger .mount .detail-zoom img{ transform:scale(2); transform-origin:93% 96%; }
+.ledger-note{ font-size:var(--step--1); color:var(--slate); margin-top:var(--s-5); max-width:70ch; }
+
+/* ---------- Chapter III: the owners ---------- */
+.owners .photo-missing{ font-size:var(--step--1); }
+@media (max-width:899px){ .owners .photo-missing{ order:2; aspect-ratio:3/2; } }
+.owners .photo-missing .tower-mark{ width:40px; }
+.owner-note{ background:var(--paper); border:1px solid var(--rule); border-top:3px solid var(--green); padding:var(--s-5) var(--s-6) var(--s-5) clamp(56px, 7vw, 76px); margin:var(--s-6) 0; position:relative; }
+.owner-note::before{ content:"\201C"; position:absolute; top:14px; left:clamp(14px, 2vw, 22px); font-family:var(--font-display); font-size:4rem; line-height:1; color:var(--gold); }
+.owner-note h3{ font-family:var(--font-display); font-style:italic; font-weight:400; font-size:var(--step-1); margin:0 0 var(--s-3); }
+.owner-note .sig{ font-family:var(--font-display); font-style:italic; color:var(--green); text-align:right; margin:var(--s-4) 0 0; }
+.owners h3.story-sub{ font-size:1.375rem; margin-top:var(--s-6); }
+
+/* ---------- Chapter IV: preservation ---------- */
+.work-table th[scope="row"]{ width:34%; }
+.work-table td{ font-size:var(--step--1); }
+@media (max-width:480px){ .work-table th, .work-table td{ padding:10px 8px; } .work-table tbody th{ font-size:.95rem; } }
+.stamp-done{
+  display:inline-block; font-size:.6875rem; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--green); border:1.5px solid var(--green); padding:1px 7px; border-radius:2px; transform:rotate(-2deg);
+  margin-left:4px; vertical-align:.1em; white-space:nowrap;
+}
+.preservation-photo{ margin:0; }
+.approach{ margin-top:var(--s-6); max-width:66ch; font-family:var(--font-display); font-style:italic; font-size:var(--step-1); line-height:1.5; color:var(--green); }
+
+/* ---------- Chapter V: Anna's tower ---------- */
+.anna{ text-align:center; }
+.anna .tower-mark{ width:44px; color:var(--straw); margin:0 auto var(--s-5); }
+.anna .eyebrow{ justify-content:center; }
+.anna h2{ font-size:var(--step-4); }
+.anna .lead{ font-family:var(--font-display); font-style:italic; font-size:var(--step-2); line-height:1.35; max-width:30ch; margin-inline:auto; }
+.anna p{ max-width:56ch; margin-inline:auto; }
+.anna .rule-oxford{ color:var(--straw); width:120px; margin:var(--s-6) auto; opacity:.7; }
+
+/* ---------- Chapter VI: further reading ---------- */
+.reading{ list-style:none; margin:0; padding:0; border-top:3px solid var(--green); counter-reset:ref; }
+.reading li{
+  counter-increment:ref; position:relative; padding:var(--s-4) 0 var(--s-4) 2.6rem;
+  border-bottom:1px solid var(--rule); font-size:var(--step--1); line-height:1.55;
+}
+.reading li::before{ content:counter(ref); position:absolute; left:0; top:var(--s-4); font-family:var(--font-poster); font-size:1.6rem; line-height:1; color:var(--gold); }
+.reading cite{ font-style:italic; }
+.reading a{ font-weight:600; }
+.reading .what-for{ display:block; color:var(--slate); margin-top:2px; }
+.memory{ margin-top:var(--s-6); }
+
+/* ---------- Closing ---------- */
+.story-close{ text-align:center; }
+.story-close h2{ max-width:22ch; margin-inline:auto; }
+.story-close p{ max-width:52ch; margin-inline:auto; }
+.story-close .btn-row{ justify-content:center; margin-top:var(--s-5); }

@@ -1,0 +1,10 @@
+# Local only: never pushed to the public repo
+research/
+private/
+.claude/
+.DS_Store
+
+# Full-size photo originals (pages use the web/ copies)
+site/assets/photos/*/*.jpg
+site/assets/photos/*/*.jpeg
+site/assets/photos/*/*.png

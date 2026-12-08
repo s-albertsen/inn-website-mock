@@ -1,0 +1,59 @@
+/* Happenings page only (happenings.html). Loaded after site.css. */
+
+/* Hero: portrait split like the homepage; photo first on small screens */
+.hap-hero{ background:var(--paper); }
+.hap-hero h1{ margin-bottom:var(--s-2); }
+.hap-hero .deck{ margin-bottom:0; }
+.hap-hero .body{ max-width:50ch; margin:var(--s-5) 0 var(--s-6); }
+@media (max-width:520px){ .hap-hero .tonight-line .sep{ display:none; } }
+@media (min-width:900px){
+  .hap-hero{ grid-template-columns:minmax(0, 1.08fr) minmax(0, .92fr); }
+  .hap-hero .photo{ min-height:600px; }
+}
+@media (max-width:899px){
+  .hap-hero .photo{ order:-1; aspect-ratio:4/5; max-height:66vh; }
+}
+
+/* The board: paper handbills pinned on Vellum; 3 across, stacked on phones */
+.notices--board{ grid-template-columns:repeat(3, minmax(0, 1fr)); }
+.theme-vellum .notices--board .notice:not(.notice--blank){ background:var(--paper); box-shadow:0 1px 0 rgb(0 0 0 / .06), 0 10px 22px -18px rgb(31 42 39 / .45); }
+@media (max-width:899px){ .notices--board{ grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+@media (max-width:767px){
+  .notices--board{ display:grid; overflow:visible; margin-inline:0; padding-inline:0; padding-bottom:0; }
+  .notices--board > *{ flex:none; }
+}
+@media (max-width:599px){ .notices--board{ grid-template-columns:1fr; } }
+.notice .src a{ text-underline-offset:.2em; }
+.notice--blank{ background:transparent; border:2px dashed rgb(90 96 102 / .45); box-shadow:none; }
+.notice--blank::before, .notice--blank::after{ display:none; }
+.notice--blank{ padding-left:var(--s-5); }
+.notice--blank .notice-date .num{ color:var(--gold-ink); }
+.board-note{ margin-top:var(--s-5); }
+
+/* 2027 register */
+.ledger--dates .when{ font-size:2rem; line-height:.95; }
+.ledger--dates .when span{ display:block; }
+@media (max-width:560px){ .ledger--dates .when span{ display:inline; } }
+.ledger--dates .what h3{ margin-bottom:.15em; }
+.ledger--dates .what .meta{ font-size:.72rem; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 .45em; }
+.ledger--dates .what p{ margin:0 0 .45em; }
+.ledger--dates .what .src{ font-size:var(--step--2); font-weight:600; margin:0; }
+@media (max-width:899px){ .year-aside .photo{ aspect-ratio:4/3; } }
+.year-aside .callout{ margin-top:var(--s-5); }
+.year-aside .callout h3{ margin-bottom:.35em; }
+
+/* Over the years */
+.history-item .eyebrow{ margin-top:var(--s-5); }
+.history-item h3{ margin-bottom:.4em; }
+.history-item .archival img{ transform:scale(1.045); } /* trims the print's scanned border */
+.nowrap{ white-space:nowrap; }
+.src-line{ font-size:var(--step--2); font-weight:600; color:var(--muted); }
+
+/* Groups + the board */
+.group-panel{ padding:clamp(28px, 4vw, 48px); height:100%; display:flex; flex-direction:column; justify-content:center; }
+.group-panel h2, .board-card h2{ font-size:var(--step-3); }
+.board-card{ height:100%; padding:clamp(28px, 4vw, 48px); }
+.board-list{ margin:var(--s-4) 0 var(--s-5); padding-left:1.1em; }
+@media (min-width:1100px){ .board-list{ columns:2; column-gap:var(--s-6); } }
+.board-list li{ margin-bottom:.25em; }
+.board-card .email-line{ font-weight:600; }
